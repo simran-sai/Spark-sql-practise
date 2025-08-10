@@ -1,0 +1,101 @@
+CustomerID,CustomerName,Email,PhoneNumber,DOB,State,City,OrderID,OrderDate,ProductName,Quantity,Price,PaymentMethod,ShipMode,Comments
+C016,,qcastro@brown-hughes.com,7375456791,1967/09/15,New York,New York,O1001,2025-01-03,Macbook Air M2,2,792,Debit Card,Second Class,Payment done
+C009,Brad Green,,540861917,1991/01/25,georgia,Atlanta,O1002,2025-04-20,iPhone 15 Pro,1,2088,Debit Card,Second Class,Order #urgent
+C009,Kevin Coffey,charlescooper@hotmail.com,9320080349,1998/05/09,georgia,Atlanta,O1003,2025-04-22,Mac Studio,5,418,Cash,Standard,Missing accessories
+C009,Mark Kennedy,debraharris@wallace-burton.com,5564286088,1989/02/26,Maharashtra,Mumbai,O1004,2024-08-26,AirTag,1,696,Cash,Standard,multiple small orders
+C014,Nicholas Martin,crystal18@ortiz.com,4195739901,1982/02/02,Georgi@,Unknown,O1005,2025-04-15,AirTag,3,828,UPI,Standard,Order #urgent
+C007,Carol Williams,lisastanley@ward.info,7717464844,16/05/1969,California,Sacramento,O1006,2025-05-21,AirTag,3,708,Bank Transfer,Standard,Return requested
+C016,Jeffrey Carter,tinaprice@peters.com,73039AB168,1981/09/22,georgia,Atlanta,O1007,2024-09-03,AirTag,1,900,UPI,Second Class,-
+C018,John Terry,angela73@noemail,9725372681,05-01-1994,Californi@,San Francisco,O1008,2025-05-26,Galaxy S23 Ultra,1,2304,UPI,Second Class,Payment done
+C016,David Green,pruitttim@hotmail.com,1622620589,01/06/1973,Georgia,Atlanta,O1009,2024-08-29,Apple Watch Series 9,1,600,Debit Card,Standard,-
+C007,Kristen Kent,johningram@rush.com,2895749105,2002-05-22,C@liforni@,Unknown,O1010,2024-09-16,iPad Pro,5,2352,Credit Card,Second Class,Missing accessories
+C004,Madison Smith,ewarren@domain.com,9532290006,18/08/1965,New York,New York,O1011,2025-05-20,Apple Watch Series 9,4,1092,Credit Card,First Class,Payment done
+C003,,,8379282326,1968-03-01,M@harashtra,Unknown,O1012,2025-04-10,Apple Watch Series 9,1,600,UPI,Standard,Missing accessories
+C016,April Johnson,john34@thomas.com,4271980513,1975/08/14,georgia,Atlanta,O1013,2024-09-08,Macbook Air M2,3,888,Credit Card,Standard,Delivered on time
+C014,Eddie Montgomery,carol05@gmail.com,,1984/05/30,californi@,Unknown,O1014,2025-05-05,iPhone 15 Pro,3,226,UPI,First Class,Order #urgent
+C017,Evan Griffin,jessicapierce@gmail.com,726407969,12/04/1974,Texas,Dallas,O1015,2025-02-01,iPhone 15 Pro,5,2328,Cash,Second Class,Missing accessories
+C006,Timothy Obrien,davidflores@domain.com,9053130745,26/10/1994,Georgia,Atlanta,O1016,2025-01-28,Galaxy S23 Ultra,2,1512,Debit Card,Second Class,multiple small orders
+C012,Joshua Walker,zachary87@king.com,8824719613,29-01-2003,New York,New York,O1017,2025-07-28,iPhone 14,5,1368,Credit Card,Same Day,Return requested
+C015,Oscar Boyle,lindagarcia@miller.net,1137056163,29/10/1970,Maharashtra,Pune,O1018,2025-01-28,iPhone 15 Pro,4,289,UPI,Same Day,Missing accessories
+C006,Sarah Summers,kmacdonald@lee-burke.com,3702840885,2000/01/18,Maharashtra,Pune,O1019,2025-02-13,iPad Pro,1,2232,Debit Card,Standard,Return requested
+C015,,ismith@hotmail.com,7297527332,08-05-1978,Georgia,Atlanta,O1020,2025-07-25,iPhone 15 Pro,2,2400,Debit Card,Same Day,Return requested
+C012,Mackenzie Simpson,amy21@yahoo.com,5020125156,1998/07/18,Georgia,Atlanta,O1021,2024-08-15,iPhone 14,4,1728,UPI,Standard,Missing accessories
+C009,Natalie Burnett,lisavaughn@clark.com,3636194723,1991/07/16,Californi@,Los Angeles,O1022,2024-10-16,iPhone 15 Pro,2,1608,Debit Card,Second Class,Return requested
+C006,Kristine Collins,xmurray@noemail,750515413,1996/09/16,georgia,Atlanta,O1023,2025-02-10,iPhone 15 Pro,3,1944,Cash,Standard,Order #urgent
+C019,Matthew Thompson,imcdowell@noemail,,24-12-1965,Georgia,Atlanta,O1024,2025-06-02,AirPods Pro,2,744,UPI,Same Day,multiple small orders
+C017,Renee Williams,crawforderic@peck-wright.org,2226482066,08-03-1997,California,San Francisco,O1025,2024-08-19,Apple Watch Series 9,3,1068,Credit Card,Standard,multiple small orders
+C020,John Russell,,290335502,24/02/2005,Maharashtra,Mumbai,O1026,2025-06-09,iPhone 14,1,1800,Bank Transfer,Second Class,Payment done
+C016,Brittany Ingram,currylaura@johnson.com,69810AB173,07-02-1967,georgia,Atlanta,O1027,2025-05-15,iPhone 15 Pro,2,2064,Cash,First Class,multiple small orders
+C006,Sandra James,william62@yahoo.com,4734853154,1981-07-04,New York,New York,O1028,2025-02-28,AirTag,3,780,Debit Card,First Class,Missing accessories
+C020,Wendy Espinoza,tsmith@mcknight.com,,2000-08-11,new york,Unknown,O1029,2024-11-02,AirTag,1,600,Credit Card,First Class,Payment done
+C016,Carrie Davis,yhill@gmail.com,7702541304,13-09-1979,New York,New York,O1030,2025-02-02,iPhone 15 Pro,2,1416,Cash,Standard,-
+C007,Ms. Jade Perry,richardcross@brewer.biz,6625335497,13-08-1975,California,Sacramento,O1031,2025-03-02,AirPods Pro,5,624,Debit Card,Same Day,multiple small orders
+C010,Brandy Berger,randallhansen@hotmail.com,6738522263,10-06-1980,New York,New York,O1032,2024-10-31,iPhone 15 Pro,1,2256,Debit Card,Same Day,Missing accessories
+C003,Leah Glenn,jon70@noemail,6826336393,05/11/1997,New York,New York,O1033,2025-07-18,iPad Pro,3,2280,Cash,Same Day,Payment done
+C007,Nicole Phillips,,592773163,29/04/1996,georgia,Atlanta,O1034,2024-11-16,AirTag,1,1020,Bank Transfer,Same Day,Payment done
+C003,Teresa Neal,lisa98@domain.com,35403AB227,1967-10-04,New York,New York,O1035,2024-12-30,Apple Watch Series 9,4,988,Bank Transfer,Second Class,Missing accessories
+C008,Stephanie Fisher,rickgarner@noemail,3901749490,1994/12/05,New York,New York,O1036,2025-04-08,iPhone 15 Pro,2,2304,Cash,Second Class,Delivered on time
+C017,,xmonroe@scott-anderson.org,7291229065,07-08-1973,georgia,Atlanta,O1037,2024-10-23,iPad Pro,4,1896,Debit Card,Second Class,multiple small orders
+C012,Connor Conrad,ramirezjoshua@bell.com,670277596,1986/05/12,New York,New York,O1038,2025-07-25,AirTag,2,1188,Bank Transfer,Standard,Return requested
+C001,Jessica Fuller,,5454345924,04-01-2005,Maharashtra,Pune,O1039,2024-10-11,Macbook Air M2,5,1152,Bank Transfer,Same Day,Order #urgent
+C003,Billy Green,hawkinstracy@noemail,3264173700,1974/03/16,georgia,Atlanta,O1040,2025-04-19,Macbook Air M2,2,1068,Debit Card,First Class,Return requested
+C002,Richard Mccarty,harrisbrianna@blackwell-lozano.biz,3785183450,1966/02/22,Texas,Dallas,O1041,2025-03-29,AirPods Pro,2,780,UPI,First Class,Missing accessories
+C013,Theresa Duncan,hintonkathleen@noemail,57248AB563,1973-07-17,maharashtra,Unknown,O1042,2025-04-16,AirPods Pro,5,1056,Debit Card,Same Day,Delivered on time
+C019,Priscilla Colon,danielle88@torres.com,4656015332,2003/05/02,Texas,Dallas,O1043,2024-08-26,Apple Watch Series 9,4,1176,Debit Card,Standard,-
+C012,Valerie Francis,ramirezdan@noemail,7726825298,29-10-1996,C@lifornia,Unknown,O1044,2025-06-09,AirPods Pro,1,840,Cash,First Class,Missing accessories
+C013,Clayton Blanchard,,9731324486,1975-11-17,California,Los Angeles,O1045,2025-07-19,Macbook Air M2,4,684,UPI,Same Day,multiple small orders
+C003,Melissa Williams DDS,dennisleonard@hotmail.com,3741230818,22-12-1995,Maharashtra,Mumbai,O1046,2025-05-18,Mac Studio,4,3384,Bank Transfer,Same Day,multiple small orders
+C007,Kelly Wiggins,davidgill@wilkerson-fritz.net,5432090520,02-06-1980,California,Sacramento,O1047,2025-04-07,Apple Watch Series 9,5,720,Bank Transfer,Second Class,multiple small orders
+C019,Aaron Madden,monroesheila@domain.com,4573095182,1965/08/12,New York,New York,O1048,2024-12-03,AirTag,4,1164,Debit Card,Second Class,Return requested
+C017,,carterdavid@noemail,8396587053,21/08/1981,georgia,Atlanta,O1049,2025-06-16,AirPods Pro,2,828,Bank Transfer,Second Class,Payment done
+C006,Sharon Elliott,patrick64@gmail.com,,13-06-1968,Californi@,San Francisco,O1050,2025-07-15,iPhone 14,4,452,Cash,Same Day,-
+C013,Gina Mcdaniel,charleneestrada@neal.com,1997365691,1969/12/10,Maharashtra,Pune,O1051,2024-11-18,iPhone 15 Pro,2,2280,Bank Transfer,Second Class,-
+C019,Daniel Mercado,,5243070148,28/06/2003,Texas,Dallas,O1052,2024-12-27,Apple Watch Series 9,5,792,Credit Card,Second Class,Delivered on time
+C010,Brandon Myers,aaronwilliams@hotmail.com,,1969/02/18,Maharashtra,Pune,O1053,2024-11-29,Mac Studio,5,3024,UPI,First Class,Order #urgent
+C001,Michael Holmes,,7934179799,1980/04/12,Californi@,Los Angeles,O1054,2024-12-09,iPhone 14,5,1392,Cash,Standard,Return requested
+C005,Raymond Conner,thomasgarcia@hotmail.com,6682695542,24/05/1981,Tex@s,Unknown,O1055,2025-03-28,Macbook Air M2,2,648,UPI,Second Class,-
+C001,Christopher Harrison,,833142932,02/01/2002,Texas,Dallas,O1056,2024-09-16,iPhone 15 Pro,5,2328,Debit Card,Second Class,Return requested
+C006,Joseph Coleman,brentcastro@phillips.com,6093550714,07/07/1967,Texas,Dallas,O1057,2025-03-27,iPad Pro,1,2184,Bank Transfer,Second Class,Return requested
+C020,Zachary Booker,karenramirez@yahoo.com,7894828383,20-07-1987,Maharashtra,Pune,O1058,2025-07-10,Galaxy S23 Ultra,1,1728,UPI,First Class,multiple small orders
+C005,David Khan,harrisheather@hahn.com,7627447723,2003/01/19,California,Los Angeles,O1059,2025-01-10,AirTag,1,1104,Debit Card,Standard,Delivered on time
+C019,Karen Andrews,barrycole@hotmail.com,4314284247,1991-07-20,New York,New York,O1060,2024-10-26,iPad Pro,2,1680,Cash,Second Class,Return requested
+C006,John Nelson,misty65@hotmail.com,8143536182,1982/01/03,New York,New York,O1061,2025-01-10,Galaxy S23 Ultra,1,544,UPI,Standard,Missing accessories
+C002,,frankparker@hotmail.com,7698070014,08-06-1987,Georgia,Atlanta,O1062,2025-06-28,AirTag,3,1176,Cash,First Class,Return requested
+C009,Steven Boyd,dustin93@noemail,8878408975,1966/12/27,California,Sacramento,O1063,2025-01-07,iPhone 14,2,1656,Bank Transfer,Same Day,Return requested
+C018,Samantha Davila,deanwilliams@gmail.com,7949203357,1965/03/11,Georgia,Atlanta,O1064,2025-04-28,Sony WH-1000XM5,1,1638,Bank Transfer,Standard,Return requested
+C007,Amber Meyer,victor32@yahoo.com,8223374225,1997/12/02,Californi@,San Francisco,O1065,2024-11-17,Macbook Air M2,1,996,Debit Card,Second Class,Order #urgent
+C010,Leslie Brown,amywarren@gmail.com,7861125390,1969/05/02,new york,Unknown,O1066,2025-06-30,Apple Watch Series 9,3,1104,Cash,First Class,Payment done
+C011,Brandon Brown,,1756780780,08/09/1991,texas,Unknown,O1067,2025-07-27,Apple Watch Series 9,5,1188,Bank Transfer,Second Class,Delivered on time
+C019,James Spencer,ramoschristopher@hotmail.com,6788366388,19/06/1968,California,Los Angeles,O1068,2024-09-08,Macbook Air M2,4,624,Debit Card,Second Class,Order #urgent
+C014,Carol Holland,christinechristian@gmail.com,6125216476,09-08-1998,Maharashtra,Mumbai,O1069,2025-06-20,AirPods Pro,5,768,Debit Card,Standard,Order #urgent
+C005,David Horn,vsoto@domain.com,4430645662,07/01/1973,Maharashtra,Pune,O1070,2025-08-03,AirPods Pro,4,852,Bank Transfer,Second Class,multiple small orders
+C014,Lisa Wright DDS,harmonchristine@noemail,7089435236,1997-12-23,New York,New York,O1071,2024-08-12,Galaxy S23 Ultra,3,1368,UPI,Second Class,Payment done
+C008,Peter King,kathryn54@yahoo.com,6711099322,24-01-1994,Californi@,San Francisco,O1072,2025-02-21,Mac Studio,2,3312,Credit Card,First Class,Order #urgent
+C013,Gregory Hall,briansharp@gmail.com,5944051308,1966-02-02,georgia,Atlanta,O1073,2025-06-15,iPhone 14,1,2376,Cash,First Class,-
+C012,,elizabethyoung@domain.com,5421535002,1995/02/19,C@lifornia,Unknown,O1074,2025-05-01,Macbook Air M2,3,624,Credit Card,Same Day,Payment done
+C017,,maynardanthony@hotmail.com,5879467558,12-10-2003,California,San Francisco,O1075,2025-02-19,iPhone 14,4,1392,Cash,Standard,Order #urgent
+C009,Samantha Curtis,operry@gmail.com,,27/11/2002,georgia,Atlanta,O1076,2025-05-12,AirPods Pro,3,852,Debit Card,Same Day,Missing accessories
+C005,Cathy Clements,amyrichmond@noemail,6672619175,21/01/2005,Georgia,Atlanta,O1077,2025-05-06,Galaxy S23 Ultra,1,1296,Credit Card,Same Day,Return requested
+C018,Maria Maxwell,walkerkevin@cole.com,,23-12-1996,Texas,Houston,O1078,2024-10-23,Macbook Air M2,5,1200,Credit Card,First Class,-
+C015,Nicholas Ross,cynthiaclark@hensley.org,6670156413,31/12/1970,new york,Unknown,O1079,2025-07-19,Sony WH-1000XM5,3,1662,Cash,Same Day,Delivered on time
+C011,Richard Chapman,david34@gmail.com,8129939087,1985/12/09,georgia,Atlanta,O1080,2025-01-17,Sony WH-1000XM5,5,1530,Bank Transfer,Same Day,multiple small orders
+C004,Alicia Jordan,david63@noemail,6197170627,27/07/1979,Maharashtra,Mumbai,O1081,2025-03-05,Mac Studio,4,2592,UPI,First Class,Order #urgent
+C001,Kelly Parker,elewis@hotmail.com,2143298636,1976-07-09,California,Sacramento,O1082,2025-06-22,Macbook Air M2,1,1152,Credit Card,Second Class,Missing accessories
+C013,Harold Davis,davisgeorge@lee.net,4723260573,1997/08/14,California,Los Angeles,O1083,2024-11-19,iPhone 14,1,1774,Cash,Same Day,Return requested
+C004,Pamela Rivera,meghan05@mills-savage.com,1312348672,06-09-2001,Georgia,Atlanta,O1084,2025-06-19,Mac Studio,4,2052,Cash,First Class,Payment done
+C018,Kenneth Ray,brandon35@hotmail.com,47635AB410,27/01/1977,Texas,Dallas,O1085,2024-10-08,AirPods Pro,5,1903,Bank Transfer,Standard,multiple small orders
+C014,Robert Lewis,ebuck@noemail,8565739217,1989-01-08,Georgia,Atlanta,O1086,2025-02-01,Apple Watch Series 9,5,864,UPI,First Class,Payment done
+C011,Jessica Horne,howardkathryn@noemail,7020322860,11-11-1971,New York,New York,O1087,2024-08-30,Macbook Air M2,4,996,Debit Card,Standard,Delivered on time
+C002,Amanda Sosa,,5215403367,1979/08/04,California,San Francisco,O1088,2024-09-25,AirTag,2,1092,Bank Transfer,Second Class,Payment done
+C009,Patricia Lane,lindachase@domain.com,2277848745,16-01-1980,Georgi@,Unknown,O1089,2024-11-26,Galaxy S23 Ultra,5,1728,Cash,First Class,Missing accessories
+C017,Johnny Baird,donald14@rivera.com,77610AB71,12/12/1978,georgia,Atlanta,O1090,2025-05-12,iPhone 15 Pro,4,1656,UPI,Standard,Payment done
+C015,,lopezmichael@yahoo.com,122132112,22/09/2000,New York,New York,O1091,2024-11-06,Mac Studio,1,286,Credit Card,Same Day,Missing accessories
+C002,Melissa Brown,nicholascook@gmail.com,5836889203,1999-08-14,californi@,Unknown,O1092,2025-05-29,AirTag,3,900,Cash,First Class,Payment done
+C004,Laurie King,jacobmorgan@larsen.com,6207266547,1998/05/24,georgi@,Unknown,O1093,2025-08-01,iPhone 15 Pro,1,1656,UPI,First Class,Missing accessories
+C020,Tara Smith,georgekimberly@hotmail.com,7537840985,1974-07-25,Georgia,Atlanta,O1094,2024-10-20,AirPods Pro,4,600,Debit Card,Standard,-
+C013,Brian Rodriguez,uhinton@domain.com,9766497495,03/08/1971,Georgia,Atlanta,O1095,2024-09-14,iPad Pro,5,1656,Bank Transfer,First Class,-
+C018,Jennifer Winters,richardsonscott@noemail,3501214176,07/11/1992,Maharashtra,Pune,O1096,2025-01-14,iPhone 14,1,2136,Debit Card,Second Class,Missing accessories
+C009,Jessica Robertson,palmerapril@ortega.info,646248104,18/11/1964,Georgia,Atlanta,O1097,2025-06-05,Galaxy S23 Ultra,1,1305,Bank Transfer,Standard,Payment done
+C013,Nancy Garcia,joneslisa@miller.org,,2002/08/08,new york,Unknown,O1098,2025-07-27,AirTag,3,1020,Cash,Same Day,Payment done
+C011,Betty Lopez,stevenwhite@hotmail.com,,1991/04/01,Maharashtra,Mumbai,O1099,2025-07-30,AirTag,1,624,Bank Transfer,First Class,Payment done
+C020,Erica Garcia,,4111877460,1976-10-22,Maharashtra,Pune,O1100,2024-10-20,iPhone 14,5,1416,Debit Card,Same Day,Delivered on time
